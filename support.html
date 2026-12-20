@@ -9,8 +9,8 @@
     --bg: #FBF7F4;
     --card: #FFFFFF;
     --text: #4A4038;
-    --muted: #7D6E62;
-    --brand: #B85539;
+    --muted: #66574C;
+    --brand: #983C25;
     --line: #EFE6DE;
   }
   @media (prefers-color-scheme: dark) {
@@ -33,8 +33,8 @@
   }
   main { max-width: 46rem; margin: 0 auto; }
   h1 { font-size: 2rem; letter-spacing: -.5px; margin: 0 0 .25rem; }
-  h2 { font-size: 1.2rem; margin: 2.25rem 0 .6rem; color: var(--brand); }
-  h3 { font-size: 1rem; margin: 1.4rem 0 .4rem; }
+  h2 { font-size: 1.55rem; margin: 2.25rem 0 .6rem; color: var(--brand); }
+  h3 { font-size: 1.2rem; color: var(--brand); margin: 1.4rem 0 .4rem; }
   .updated { color: var(--muted); font-size: .9rem; margin: 0 0 2rem; }
   .lede { font-size: 1.05rem; }
   ul { padding-left: 1.2rem; }
@@ -49,13 +49,162 @@
   .scroll { overflow-x: auto; }
   a { color: var(--brand); }
   footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+  h4 { font-size: 1rem; margin: 1.4rem 0 .4rem; }
+  h1, h2, h3, h4 { line-height: 1.3; }
+  body { overflow-wrap: anywhere; }
+  ol { padding-left: 1.4rem; }
+  a { text-underline-offset: .18em; }
+  a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+  [id] { scroll-margin-block-start: 1rem; }
+  nav { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+  nav a { display: inline-block; padding-block: .45rem; }
+  section { margin-block: 1.75rem; border-top: 2px solid var(--line); }
+  h2:target, h3:target, h4:target { text-decoration: underline; text-underline-offset: .2em; }
+  @media print { nav, .return { display: none; } h2, h3, h4 { break-after: avoid; } }
 </style>
 </head>
 <body>
-<main>
+<main id="top">
 
 <h1>Alba Support</h1>
-<p class="updated">Last updated: 1 August 2026</p>
+<p class="updated">Last updated <time datetime="2026-12-20">20 December 2026</time></p>
+<p class="lede">Check the version and build number beside Alba in TestFlight. Choose the section for your build.</p>
+<nav class="box" aria-label="Choose your version">
+  <a href="#build-41">1.1.0 (41) · TestFlight beta</a>
+  <a href="#build-34">1.0.0 (34) · Earlier version</a>
+  <a href="privacy.html">Privacy policy</a>
+</nav>
+
+<section id="beta" aria-labelledby="build-41">
+<h2 id="build-41">Help for the TestFlight beta (build 41)</h2>
+<p><strong>Start with a separate beta account.</strong> Updating Alba on this device opens a fresh
+practice space. Your build 34 account, tasks, points, companions and other records stay separate.
+The new beta does not transfer or erase them.</p>
+<div class="box">
+  <strong>Need help?</strong> Email <a href="mailto:support@way2goalba.com">support@way2goalba.com</a>
+  with the build number, device and what happened. We aim to reply within two business days.
+  For privacy questions, email <a href="mailto:privacy@way2goalba.com">privacy@way2goalba.com</a>.
+  Leave out children’s details, photos, passwords, PINs and codes.
+</div>
+<nav aria-label="Build 41 help topics">
+  <a href="#start">Setup</a><a href="#plans">Pro</a><a href="#day">Daily use</a>
+  <a href="#progress">Progress</a><a href="#world">Rewards</a><a href="#connections">Calendar and alerts</a>
+  <a href="#access">Account help</a><a href="#delete">Deletion</a>
+</nav>
+
+<h3 id="start">Start a practice family</h3>
+<ol>
+  <li>After the welcome screens, choose <strong>Get started</strong>. Use <strong>Continue with Google</strong>
+  or enter your own guardian email and a password you don’t use elsewhere.
+  For email signup, choose <strong>Create beta account</strong>, enter the
+  full verification code from the email and tap <strong>Confirm code</strong>.</li>
+  <li>To start a family, choose <strong>Set up my family</strong>. Check the family time zone and use fictional family
+  details, child nicknames, activities and places. Birth year and a child PIN are optional.
+  Confirm you have permission to create the profile.</li>
+  <li>If another guardian invited you, use the email address they invited and choose
+  <strong>I have an invite code</strong> instead. Enter the family code they shared with you.
+  The TestFlight invitation and email verification code serve different purposes.</li>
+  <li>On a second device, choose <strong>Guardian</strong> and sign in with the same beta account to see the same family.</li>
+</ol>
+
+<h3 id="plans">What does the beta cost?</h3>
+<p>Pro is included at no charge during the beta. There is no purchase, trial, subscription or automatic
+renewal. Each practice family can have up to six children and four guardians, including the owner.
+Google Calendar has its own invitation list.</p>
+<p>Use <strong>Settings → Family members → Invite a guardian</strong> to create a code and share it
+privately with the intended adult. Invite only people you trust. Active guardians can see profiles,
+schedules, task photos, progress, shared feelings and rewards.</p>
+
+<h3 id="day">Plan the day</h3>
+<p>On <strong>Today</strong>, tap a child’s name for their events and times, followed by tasks. Under
+the name, tap the plus to add a task, the hand with a coin to give a bonus or the bell to review tasks
+and rewards. Tap <strong>Tomorrow</strong> to look ahead and <strong>Today</strong> to return.</p>
+<p>In <strong>Planner</strong>, tap <strong>+</strong>. Choose <strong>Event</strong> for a timed or
+all-day commitment, or <strong>Task</strong> for something to check off. Shared events appear once on
+the family calendar. Changes affect everyone attending.</p>
+<p>Tap the sprout on a guardian tab for <strong>Kid Mode</strong>. Set a Parent PIN if prompted.
+Choose a profile and open <strong>My day</strong> to tick off tasks. If a task needs a photo, use a
+practice object without people or identifying details. Cancelling leaves the task open. Family photo
+access expires within 14 days. See <a href="privacy.html#photos">how photo cleanup works</a>.</p>
+<p>For another walkthrough, open <strong>Settings → Guides → Replay guide</strong>. Choose a child’s
+guide to show it next time they open My day on this device.</p>
+
+<h3 id="progress">Progress and mood check-ins</h3>
+<p>Choose a child in <strong>Progress</strong> to see their weekly recap, milestones and coins earned.
+Open a task to review scheduled days. Graduate a task when reminders are no longer useful.</p>
+<h4>How can we try mood check-ins?</h4>
+<p>Check-ins are off by default. Use a practice answer. If you have permission, select the child in Progress,
+open <strong>Mood check-ins → Set up</strong> and read the notice before choosing
+<strong>Allow mood check-ins</strong>. All active guardians in the family can see shared feelings.</p>
+<p>In <strong>My day</strong>, the child can choose a face or tap <strong>Skip</strong>. To answer
+later, tap <strong>Share how I feel</strong>. To change or remove today’s choice, tap
+<strong>Change</strong>. The family time zone sets the day. Feelings never affect coins or tasks.</p>
+<p>Answers are kept for eight weeks. A skip or removal shows a blank. Daily cleanup removes the
+temporary marker after that family day ends. Use <strong>Progress → Mood this week → Manage →
+Turn off and erase check-ins</strong> to stop and erase that child’s history for everyone.
+See <a href="privacy.html#mood">mood privacy</a>.</p>
+
+<h3 id="world">Coins, rewards and the island</h3>
+<p>Set up rewards in <strong>Rewards → Shop</strong> and confirm new skills in <strong>Rewards → Skills</strong>.
+Children can see earned badges in <strong>My skills</strong> and choose one for their companion.</p>
+<p>A reward request reserves its price until a guardian decides. Declining restores the coins.
+In Kid Mode, see pending rewards under <strong>Shop → My bag</strong> and completed requests in
+<strong>History</strong>. Families provide their own rewards. Coins have no cash value.</p>
+<p>Each child chooses a new companion. In <strong>My world → Decorate</strong>, place or move an item
+and choose <strong>Save this spot</strong>. Choose <strong>Put away</strong> to reuse it later.</p>
+
+<h3 id="connections">Calendar and notifications</h3>
+<h4>How do I connect Google Calendar?</h4>
+<p>Calendar sync is an optional pilot for invited guardians. You can use Planner without it.
+To request an invitation, open Feedback in Settings and leave out child and event details.</p>
+<p>
+Google sign-in alone gives Alba no calendar access. Invited guardians can open
+<strong>Settings → Google Calendar</strong>, select a child and grant access with an adult’s
+Google account. Use only the dedicated calendar for that fictional nickname. Avoid guests.</p>
+<p>Event titles, dates, times, locations and cancellations sync automatically in both directions.
+An edit or cancellation on one connected calendar can affect every child attending a shared event,
+including their connected calendars. Tasks and rewards stay in Alba.</p>
+<p>Pull down in <strong>Planner → Calendar</strong> to refresh. Resolve conflicting changes in
+<strong>Settings → Google Calendar</strong>. Disconnect there to stop future sync. Existing events
+stay in both places. See <a href="privacy.html#calendar">how to revoke access and remove copies</a>.</p>
+<h4>Why didn’t an alert arrive?</h4>
+<p>Opening build 41 retires the old daily and weekly reminders on this device. Choose your beta alerts
+in <strong>Settings → My notifications</strong>. Turn on <strong>Receive on this device</strong>,
+choose your alerts and tap <strong>Save preferences</strong>. Check iOS notification permission,
+Focus, quiet hours and the family time zone. The Kid Mode <strong>Daily task reminder</strong> applies
+to unfinished tasks with reminders for the selected child.</p>
+<h4>How can I remember to share encouragement?</h4>
+<p>Tap <strong>Remind me tonight</strong> in Progress and allow iOS notifications. This sets a one-time
+reminder on this iPhone or iPad for 7:30 pm in the family time zone, or about ten minutes from now if
+later. If quiet hours are too close, try tomorrow. Use <strong>Cancel tonight’s reminder</strong>
+or enter Kid Mode to cancel it.</p>
+
+<h3 id="access">Account help and feedback</h3>
+<h4>What if a code or password doesn’t work?</h4>
+<p>Check your email address and spam folder. Tap <strong>Send another</strong> and use the newest code.
+For a forgotten password, choose <strong>Forgot your password?</strong> and enter the entire reset code
+and a new password. If you used Google, sign in with the same Google account.</p>
+<h4>How do I leave Kid Mode?</h4>
+<p>Tap the lock on My day. Use <strong>Forgot PIN?</strong> to verify the same guardian account and
+set a new Parent PIN. Change a child’s PIN in <strong>Settings → Children</strong>.</p>
+<h4>How do I send feedback?</h4>
+<p>Tap the speech bubble on Today or choose Feedback in Settings. Suggest artwork in a reward or
+skill editor. Leave out personal details. Reviewers can see feedback for 90 days. See
+<a href="privacy.html#feedback">feedback storage and removal</a>.</p>
+<h4 id="delete">How do I delete the beta account?</h4>
+<p>Before joining or creating a family, use <strong>Delete beta account</strong>. After setup, go to
+<strong>Settings → Delete all data</strong> and read both confirmations. This permanently removes
+the beta account, feedback and families you own. Other guardians lose access to those families.
+Other owners keep their family records. Earlier build 34 data and Google copies stay separate.</p>
+<p>See <a href="privacy.html#retention">photo cleanup, backups and deletion</a>. If you cannot sign in,
+email <a href="mailto:privacy@way2goalba.com">privacy@way2goalba.com</a> from the account address.</p>
+
+<p class="return"><a href="#top">Back to version selection</a></p>
+</section>
+
+<section id="legacy" aria-labelledby="build-34">
+<h2 id="build-34">Help for Alba 1.0.0 (build 34)</h2>
+<p class="updated">Information for build 34 as of 1 August 2026. Using the new beta? <a href="#build-41">Go to build 41</a>.</p>
 
 <p class="lede">Alba is a habit and reward journey that parents set up for their children. Tasks earn
 points and experience, which grow a companion character and unlock new skills. This page answers the
@@ -67,56 +216,56 @@ questions we are asked most often — if yours is not here, email us and a perso
   <a href="mailto:privacy@way2goalba.com">privacy@way2goalba.com</a>.
 </div>
 
-<h2>Getting started</h2>
+<h3>Getting started</h3>
 
-<h3>Setting up the first child</h3>
+<h4>Setting up the first child</h4>
 <p>A grown-up creates the account with an email address and password, names the family, then adds a
 child. A child never needs an email address or a login of their own. After that you can add tasks, or
 start from one of the ready-made task packs and edit it to suit your family.</p>
 
-<h3>Adding more children</h3>
+<h4>Adding more children</h4>
 <p>Open the parent screens and add another child. Each child gets their own tasks, points, companion and
-progress; nothing is shared between them.</p>
+progress. Nothing is shared between them.</p>
 
-<h3>Adding another parent or a caregiver</h3>
+<h4>Adding another parent or a caregiver</h4>
 <p>From the parent screens you can invite up to two parents and two caregivers. Parents can do
-everything; caregivers can approve completed tasks but cannot change the reward economy or delete data.</p>
+everything. Caregivers can approve completed tasks but cannot change the reward economy or delete data.</p>
 
-<h2>Everyday questions</h2>
+<h3>Everyday questions</h3>
 
-<h3>Points and experience are not the same thing</h3>
+<h4>Points and experience are not the same thing</h4>
 <p>Points are the spendable currency — they go up when a task is approved and down when a reward is
 bought. Experience only ever goes up, and it drives levels and the companion's growth. This is
-deliberate: spending a reward should never cost a child the progress they have earned.</p>
+deliberate. Spending a reward should never cost a child the progress they have earned.</p>
 
-<h3>Approving a task</h3>
+<h4>Approving a task</h4>
 <p>When a child marks a task done it goes to the grown-up for approval, with a photo attached if you
 turned photo proof on for that task. Approving it awards the points and experience.</p>
 
-<h3>When the day resets</h3>
+<h4>When the day resets</h4>
 <p>Daily tasks and streaks reset at midnight in the time zone set on the family account. If you have
 moved, update the time zone in the parent settings so the reset happens at the right moment.</p>
 
-<h3>A streak was lost unfairly</h3>
+<h4>A streak was lost unfairly</h4>
 <p>A grown-up can award ad-hoc bonus points at any time, which is the simplest way to make good on a day
 that did not go to plan.</p>
 
-<h2>Account problems</h2>
+<h3>Account problems</h3>
 
-<h3>I forgot my password</h3>
+<h4>I forgot my password</h4>
 <p>Choose <strong>Forgot password</strong> on the sign-in screen and we email you a numeric code. Enter
 the code exactly as it appears in the email — copy all of it, as the code is longer than six digits.
 Check your spam folder if it has not arrived after a minute.</p>
 
-<h3>I forgot the parent PIN</h3>
+<h4>I forgot the parent PIN</h4>
 <p>The PIN locks the grown-up screens on a shared device. If you have lost it, sign out and sign back in
 with your email and password, which lets you set a new PIN.</p>
 
-<h3>Notifications are not arriving</h3>
+<h4>Notifications are not arriving</h4>
 <p>Check that notifications are enabled for Alba in the iOS Settings app, and that the daily reminder and
 weekly summary are switched on in Alba's parent settings.</p>
 
-<h2>Deleting your account and data</h2>
+<h3>Deleting your account and data</h3>
 <p>Open Alba, go to the parent screens, and choose <strong>Delete account and all data</strong>. This is
 immediate and permanent. It removes the family and every child in it, along with all tasks, photos,
 points, levels, streaks, skills and reward history. It cannot be undone and we keep no archived copy.</p>
@@ -124,13 +273,15 @@ points, levels, streaks, skills and reward history. It cannot be undone and we k
 <a href="mailto:support@way2goalba.com">support@way2goalba.com</a> from the address on the account and we
 will delete it for you.</p>
 
-<h2>Privacy</h2>
+<h3>Privacy</h3>
 <p>Alba contains no advertising, no analytics and no tracking. Children are never asked for an email
 address or any contact detail, and there is no chat or social feature of any kind. The full
-<a href="privacy.html">privacy policy</a> explains exactly what is collected and why.</p>
+<a href="privacy.html#build-34">privacy policy</a> explains exactly what is collected and why.</p>
 
-<footer>Alba — a habit and reward journey for families.</footer>
+<p class="return"><a href="#top">Back to version selection</a></p>
+</section>
 
+<footer>Alba for families · <a href="privacy.html">Privacy policy</a></footer>
 </main>
 </body>
 </html>

@@ -9,8 +9,8 @@
     --bg: #FBF7F4;
     --card: #FFFFFF;
     --text: #4A4038;
-    --muted: #7D6E62;
-    --brand: #B85539;
+    --muted: #66574C;
+    --brand: #983C25;
     --line: #EFE6DE;
   }
   @media (prefers-color-scheme: dark) {
@@ -33,8 +33,8 @@
   }
   main { max-width: 46rem; margin: 0 auto; }
   h1 { font-size: 2rem; letter-spacing: -.5px; margin: 0 0 .25rem; }
-  h2 { font-size: 1.2rem; margin: 2.25rem 0 .6rem; color: var(--brand); }
-  h3 { font-size: 1rem; margin: 1.4rem 0 .4rem; }
+  h2 { font-size: 1.55rem; margin: 2.25rem 0 .6rem; color: var(--brand); }
+  h3 { font-size: 1.2rem; color: var(--brand); margin: 1.4rem 0 .4rem; }
   .updated { color: var(--muted); font-size: .9rem; margin: 0 0 2rem; }
   .lede { font-size: 1.05rem; }
   ul { padding-left: 1.2rem; }
@@ -49,13 +49,165 @@
   .scroll { overflow-x: auto; }
   a { color: var(--brand); }
   footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+  h4 { font-size: 1rem; margin: 1.4rem 0 .4rem; }
+  h1, h2, h3, h4 { line-height: 1.3; }
+  body { overflow-wrap: anywhere; }
+  ol { padding-left: 1.4rem; }
+  a { text-underline-offset: .18em; }
+  a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+  [id] { scroll-margin-block-start: 1rem; }
+  nav { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+  nav a { display: inline-block; padding-block: .45rem; }
+  section { margin-block: 1.75rem; border-top: 2px solid var(--line); }
+  h2:target, h3:target, h4:target { text-decoration: underline; text-underline-offset: .2em; }
+  @media print { nav, .return { display: none; } h2, h3, h4 { break-after: avoid; } }
 </style>
 </head>
 <body>
-<main>
+<main id="top">
 
 <h1>Privacy Policy for Alba</h1>
-<p class="updated">Last updated: 31 July 2026</p>
+<p class="updated">Last updated <time datetime="2026-12-20">20 December 2026</time></p>
+<p class="lede">Check the version and build number beside Alba in TestFlight. Choose the section for your build.</p>
+<nav class="box" aria-label="Choose your version">
+  <a href="#build-41">1.1.0 (41) · TestFlight beta</a>
+  <a href="#build-34">1.0.0 (34) · Earlier version</a>
+  <a href="support.html">Support</a>
+</nav>
+
+<section id="beta" aria-labelledby="build-41">
+<h2 id="build-41">Privacy for the TestFlight beta (build 41)</h2>
+<p>Alba is operated by an individual developer trading as Alba. Contact
+<a href="mailto:privacy@way2goalba.com">privacy@way2goalba.com</a> about your information.</p>
+<p><strong>Start with a separate beta account.</strong> Use your own guardian email and fictional names,
+birth years, activities and places for the practice family. Build 34 accounts and family records stay
+separate. The beta includes Pro at no charge, with no purchase, subscription or renewal.</p>
+<p>Children use family profiles without email addresses. Alba has no advertising, public profiles,
+chat or cross-app tracking. We do not sell or rent personal information or use family data to train AI.</p>
+<nav aria-label="Build 41 privacy topics">
+  <a href="#family">Profiles</a><a href="#mood">Feelings</a><a href="#photos">Photos</a>
+  <a href="#calendar">Calendar</a><a href="#alerts">Alerts</a><a href="#feedback">Feedback</a>
+  <a href="#providers">Providers</a><a href="#retention">Deletion</a><a href="#choices">Your choices</a>
+</nav>
+
+<aside class="box" aria-label="For children">
+  <strong>For children</strong>
+  <p>Your family’s grown-ups can see your tasks, progress and rewards. If Alba asks how you feel,
+  you can tap <strong>Skip</strong>. If you pick a face, your family’s grown-ups can see it too.
+  You can change or remove it today. You get the same tasks and coins either way.</p>
+  <p>If a task asks for a picture, ask a grown-up to help. Take a picture of a practice object,
+  such as a toy, and keep people, names and addresses out of the picture.</p>
+</aside>
+
+<h3 id="family">Guardian accounts and family profiles</h3>
+<p>Guardians can sign up with an email address, password and email verification code, or use Google
+sign-in. Google supplies an account identifier, verified email and profile details. We use account
+details for sign-in, recovery and family membership. Passwords and PINs are stored as hashes. A session,
+profile selection, preferences and an unfinished companion choice can stay on your device.</p>
+<p>We use the family name, time zone, plan status, roles and invitation addresses to share plans with the right
+people and show the correct day. Invite only trusted adults. All active family guardians can see
+and manage profiles, plans, submissions, progress and rewards.</p>
+<p>Confirm you have permission to create or edit a child’s profile. We record the guardian, time and
+version of the notice. Profiles include a nickname, avatar and colour. Birth year and a child PIN
+are optional. The child PIN helps siblings open the right profile. The Parent PIN protects guardian screens.</p>
+<p>We store tasks, events, dates, times, participating profiles, optional locations, completions,
+approval decisions, coins, Skills, rewards, companion choices and island progress to keep devices in sync.
+In Kid Mode, a child can see their own day, Skills, coins, rewards and island. Alba does not need contacts,
+microphone access or device location services.</p>
+
+<h3 id="mood">Optional mood check-ins</h3>
+<p>Check-ins are off by default for each child. A guardian with permission can select that child in
+<strong>Progress → Mood check-ins → Set up</strong>, read the notice and choose
+<strong>Allow mood check-ins</strong>. We record the profile, guardian, time and notice version.</p>
+<p>In <strong>My day</strong>, the child can share one of nine feelings, skip, or change or remove
+the answer that day. The family time zone determines the day. The child sees today’s answer.
+All active guardians in the family can see shared feelings in Progress. There is no written explanation,
+score or effect on tasks, coins or rewards.</p>
+<p>Daily cleanup removes answers after eight weeks. Skipping or removing an answer leaves a dated
+marker without a feeling to keep the prompt closed across devices. Progress shows a blank.
+The next daily cleanup after the family day ends removes that marker.</p>
+<p>Choose <strong>Progress → Mood this week → Manage → Turn off and erase check-ins</strong> to stop
+the prompt and erase that child’s consent record, feelings and skip markers for the whole family.
+Re-enabling starts an empty history. Contact us for help with an archived profile.</p>
+
+<h3 id="photos">Optional task photos</h3>
+<p>A guardian can require a photo for a task. With camera permission, Alba resizes the picture on
+the device and uploads it to private storage for the family’s guardians to review using short-lived
+links. We use it only for that task. Use a practice object and keep faces, names and documents out of view.</p>
+<p>Access expires within 14 days. Cleanup starts after 13 days and retries failed removals, including
+after account deletion. A service failure can delay removal of the file. Task decisions and coin history
+can remain after a picture expires. Contact us about a photo without attaching it.</p>
+
+<h3 id="calendar">Optional Google Calendar pilot</h3>
+<p>Google sign-in alone gives Alba no calendar access. Manual planning works for everyone. Invited
+guardians can separately authorise Alba to create and manage a dedicated calendar for a child under
+the guardian’s Google account. Google sees the child’s nickname in the calendar name.</p>
+<p>Event titles, dates, times, locations and cancellations sync automatically in both directions.
+<strong>Editing or cancelling a shared event in Alba or one connected calendar can change it for
+all participating children and their connected calendars.</strong> Anyone with access to those
+calendars may see event details. Keep them private and avoid guests. We do not import your other calendars,
+guest lists or event notes. Tasks, photos, feelings and rewards stay out of Google Calendar.</p>
+<p>To sync and resolve conflicts, Alba stores an encrypted refresh token, account reference, calendar
+and event identifiers, revisions and conflicting versions. We use Google data for the features you
+choose. See the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API
+Services User Data Policy</a>, including its Limited Use requirements.</p>
+<p>Choose a child in <strong>Settings → Google Calendar</strong> and disconnect to stop future sync
+and remove that connection’s saved credentials. An update in progress may finish. Other connections
+continue. Existing events stay in both places and Alba keeps matching references for reconnection.
+You can also <a href="https://support.google.com/accounts/answer/13533235">revoke access in Google</a>.
+Delete any Google copies separately after disconnecting.</p>
+
+<h3 id="alerts">Optional alerts and reminders</h3>
+<p>To deliver alerts we use preferences, a device registration and push token, family membership,
+device mode and selected profile. We record delivery attempts and results to handle failures. Alerts
+omit names, task text, moods, photos and locations. Change preferences in <strong>Settings → My notifications</strong>
+or disable notifications for Alba in iOS Settings.</p>
+<p><strong>Remind me tonight</strong> schedules one encouragement reminder on the current iPhone or iPad.
+A membership reference, random identifier and time stay on that device. Cancel in Progress or switch
+to Kid Mode to cancel it.</p>
+
+<h3 id="feedback">Feedback and support</h3>
+<p>When a guardian sends feedback, including artwork suggestions, we link the topic, message and time
+to their account to review and count requests and handle removal. Alba reviewers can see it for 90 days.
+Daily cleanup removes expired messages. Deleting the sender’s account also removes feedback.
+Email us for earlier removal. We use support emails to answer questions. Leave out children’s details,
+photos, passwords, PINs and codes.</p>
+
+<h3 id="providers">Who helps run Alba</h3>
+<ul>
+  <li>Supabase provides account services, family records, private file storage and server processing.</li>
+  <li>Resend delivers account emails where configured, including verification and recovery codes.</li>
+  <li>Expo and Apple deliver app updates and optional notifications. Apple distributes the beta
+  through TestFlight and may collect diagnostics.</li>
+  <li>Google provides optional sign-in and the separately authorised Calendar pilot.</li>
+</ul>
+<p>Providers may process IP addresses, request times, app and device versions and errors to operate and
+protect the service. Servers may be outside your country. Traffic is encrypted in transit. Database access
+rules restrict family records to authorised accounts. We may disclose information when required by law.</p>
+
+<h3 id="retention">Keeping and deleting beta data</h3>
+<p>We generally keep family records while the account exists, subject to the shorter periods above.
+Before setting up or joining a family, choose <strong>Delete beta account</strong>. After setup,
+choose <strong>Settings → Delete all data</strong>. Confirming permanently removes your beta account,
+feedback and families you own, including child profiles and progress. Other guardians lose access to
+those families. Your membership of other families ends and their owners keep their shared records.</p>
+<p>Photo removal is queued and file identifiers and retry records remain until cleanup finishes.
+Backups expire on the provider’s schedule. Support and operational records may be kept to resolve requests
+or protect the service. Deleting the beta account leaves build 34 records and Google copies in place.
+Removing the app from a device leaves the account in place.</p>
+
+<h3 id="choices">Your choices and contact</h3>
+<p>Edit profiles or remove a birth year in <strong>Settings → Children</strong>. To request access,
+correction, a copy, deletion or withdrawal of permission, email
+<a href="mailto:privacy@way2goalba.com">privacy@way2goalba.com</a>. We may need to verify your identity
+and authority. For help with the controls, see <a href="support.html#access">beta account support</a>.</p>
+
+<p class="return"><a href="#top">Back to version selection</a></p>
+</section>
+
+<section id="legacy" aria-labelledby="build-34">
+<h2 id="build-34">Privacy for Alba 1.0.0 (build 34)</h2>
+<p class="updated">Information for build 34 as of 31 July 2026. Using the new beta? <a href="#build-41">Go to build 41</a>.</p>
 
 <p class="lede">Alba is a habit and reward app that parents set up for their children. We built it for
 families, and we have deliberately kept the amount of personal information it handles as small as we
@@ -68,16 +220,16 @@ could. Alba contains no advertising, no analytics, and no tracking of any kind.<
   the app at any time.
 </div>
 
-<h2>Who we are</h2>
+<h3>Who we are</h3>
 <p>Alba is operated by the app's developer, an individual developer trading as Alba. For any privacy
 question or request, contact <a href="mailto:privacy@way2goalba.com">privacy@way2goalba.com</a>.</p>
 
-<h2>Information we collect</h2>
+<h3>Information we collect</h3>
 
-<h3>From the parent or guardian</h3>
+<h4>From the parent or guardian</h4>
 <div class="scroll">
 <table>
-  <tr><th>What</th><th>Why</th></tr>
+  <tr><th scope="col">What</th><th scope="col">Why</th></tr>
   <tr><td>Email address and password</td><td>To create and secure the account, and to send password resets. Passwords are stored only as a cryptographic hash and are never visible to us.</td></tr>
   <tr><td>Display name and family name</td><td>To label the family and show who approved a task.</td></tr>
   <tr><td>Time zone</td><td>To decide when a day ends, so tasks and streaks reset at local midnight.</td></tr>
@@ -86,10 +238,10 @@ question or request, contact <a href="mailto:privacy@way2goalba.com">privacy@way
 </table>
 </div>
 
-<h3>About the child, entered by the parent</h3>
+<h4>About the child, entered by the parent</h4>
 <div class="scroll">
 <table>
-  <tr><th>What</th><th>Why</th></tr>
+  <tr><th scope="col">What</th><th scope="col">Why</th></tr>
   <tr><td>A display name</td><td>To show whose journey it is. A first name or nickname is enough — the parent chooses what to enter.</td></tr>
   <tr><td>An optional 4-digit PIN</td><td>So siblings sharing a device open the right profile. Stored only as a hash.</td></tr>
   <tr><td>Companion name</td><td>The name the child gives their companion character.</td></tr>
@@ -98,7 +250,7 @@ question or request, contact <a href="mailto:privacy@way2goalba.com">privacy@way
 </table>
 </div>
 
-<h2>What we do not collect</h2>
+<h3>What we do not collect</h3>
 <ul>
   <li>No email address, phone number, or login for a child.</li>
   <li>No date of birth, age, home address, or location data of any kind.</li>
@@ -107,18 +259,18 @@ question or request, contact <a href="mailto:privacy@way2goalba.com">privacy@way
   <li>No third-party analytics. Alba contains no analytics or advertising software.</li>
 </ul>
 
-<h2>How we use information</h2>
-<p>Only to make the app work for your family: to sign you in, show the right tasks on the right day,
+<h3>How we use information</h3>
+<p>Only to make the app work for your family. We sign you in, show the right tasks on the right day,
 keep score, deliver the notifications you enable, and let a parent approve what a child has done. We do
 not use personal information to build profiles, to advertise, or to train machine-learning models, and
 we never sell or rent it.</p>
 
-<h2>Who else processes it</h2>
+<h3>Who else processes it</h3>
 <p>We use a small number of service providers to run the app. They process data only on our instructions
 and only to provide their service.</p>
 <div class="scroll">
 <table>
-  <tr><th>Provider</th><th>Purpose</th></tr>
+  <tr><th scope="col">Provider</th><th scope="col">Purpose</th></tr>
   <tr><td>Supabase</td><td>Database, account sign-in, and private file storage.</td></tr>
   <tr><td>Expo (Expo Application Services)</td><td>Delivery of push notifications and of app updates.</td></tr>
   <tr><td>Resend</td><td>Sending account emails, such as a password reset code.</td></tr>
@@ -128,9 +280,8 @@ and only to provide their service.</p>
 <p>No other party receives personal information from Alba. We may disclose information if we are legally
 required to, for example in response to a valid legal request.</p>
 
-<h2>Children's privacy</h2>
-<p>Alba is designed for children to use, with a parent or guardian in control throughout. Consistent with
-the Children's Online Privacy Protection Act (COPPA) and comparable laws elsewhere:</p>
+<h3>Children's privacy</h3>
+<p>Alba is designed for children to use, with a parent or guardian in control throughout.</p>
 <ul>
   <li>Only an adult can create an account. A child cannot register, and is never asked for an email
       address, a phone number, or any contact detail.</li>
@@ -145,7 +296,7 @@ the Children's Online Privacy Protection Act (COPPA) and comparable laws elsewhe
 <p>If you believe a child's information has reached us in some way not described here, email
 <a href="mailto:privacy@way2goalba.com">privacy@way2goalba.com</a> and we will delete it.</p>
 
-<h2>Security</h2>
+<h3>Security</h3>
 <ul>
   <li>Every family's data is isolated at the database level. A request can only ever read or change rows
       belonging to a family the signed-in adult is a member of, enforced by the database itself rather
@@ -158,33 +309,35 @@ the Children's Online Privacy Protection Act (COPPA) and comparable laws elsewhe
 <p>No system is perfectly secure, but we keep the amount of information we hold small precisely so there
 is little to lose.</p>
 
-<h2>Keeping and deleting information</h2>
+<h3>Keeping and deleting information</h3>
 <p>We keep your family's information for as long as the account exists. You can delete it yourself at any
-time: open Alba, go to the parent screen, and choose <strong>Delete account and all data</strong>.</p>
+time. Open Alba, go to the parent screen, and choose <strong>Delete account and all data</strong>.</p>
 <p>This is immediate and permanent. It removes the family and every child in it, along with all tasks,
 photos, points, levels, streaks, skills, and reward history. It cannot be undone, and we keep no archived
 copy. Routine encrypted backups are retained by our database provider for a short period and expire on
 their own.</p>
 
-<h2>Your rights</h2>
+<h3>Your rights</h3>
 <p>Depending on where you live, you may have the right to access, correct, export, or delete your
-personal information, and to object to some processing. Most of this you can do directly in the app; for
+personal information, and to object to some processing. Most of this you can do directly in the app. For
 anything else, email <a href="mailto:privacy@way2goalba.com">privacy@way2goalba.com</a> and we will
 respond within 30 days.</p>
 
-<h2>Where information is held</h2>
+<h3>Where information is held</h3>
 <p>Alba's data is stored on servers operated by our providers, which may be located outside your country.
 Wherever it is held, it is protected as described in this policy.</p>
 
-<h2>Changes to this policy</h2>
+<h3>Changes to this policy</h3>
 <p>If we change this policy we will update the date at the top of this page. If a change materially
 affects how we handle personal information, we will also tell you in the app before it takes effect.</p>
 
-<h2>Contact</h2>
-<p>Questions, requests, or concerns: <a href="mailto:privacy@way2goalba.com">privacy@way2goalba.com</a>.</p>
+<h3>Contact</h3>
+<p>Send questions, requests or concerns to <a href="mailto:privacy@way2goalba.com">privacy@way2goalba.com</a>.</p>
 
-<footer>Alba — a habit and reward journey for families.</footer>
+<p class="return"><a href="#top">Back to version selection</a></p>
+</section>
 
+<footer>Alba for families · <a href="support.html">Support</a></footer>
 </main>
 </body>
 </html>
