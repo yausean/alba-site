@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alba Kids · Family plans and rewards for iPhone and iPad</title>
-<meta name="description" content="Try the Alba Kids 1.1 TestFlight beta. Plan family events, check off tasks and spend earned coins on a floating island. Find the family guide and privacy policy.">
+<meta name="description" content="Alba Kids helps families plan activities, build positive habits and celebrate achievements. Available exclusively on iPhone and iPad.">
 <style>
   :root {
     color-scheme: light dark;
@@ -68,7 +68,11 @@
   main > * + * { margin-top: clamp(2rem, 5vw, 3.5rem); }
   .hero, .steps, .testing, .about { display: grid; gap: 1rem; }
   .hero { align-items: center; gap: clamp(1.6rem, 4vw, 3rem); }
-  .hero svg { display: block; width: 100%; max-width: 30rem; margin: auto; border-radius: 1.5rem; }
+  .hero-visual { display: grid; gap: 1rem; justify-items: center; }
+  .hero-visual img { display: block; width: min(100%, 18rem); height: auto; border-radius: 1rem; }
+  .screenshot-placeholder { display: grid; place-items: center; min-height: 18rem; padding: 2rem; width: 100%; border: 1px dashed var(--rule); border-radius: 1.5rem; color: var(--muted); text-align: center; }
+  .availability { margin-top: .8rem; font-size: .95rem; color: var(--muted); }
+  .guide-link { display: inline-block; margin-top: .6rem; }
   .button {
     display: inline-flex;
     padding: .8rem 1.45rem;
@@ -115,63 +119,27 @@
 <main>
   <section class="hero" aria-labelledby="welcome">
     <div>
-      <p class="overline">Alba Kids 1.1 · TestFlight beta</p>
-      <h1 id="welcome">A plan your child can follow.</h1>
-      <p class="lead">Plan the day together on iPhone or iPad. In Kid Mode, children aged 5–11 can see what’s next, tick off tasks and earn coins to decorate a floating island.</p>
-      <a class="button" href="support.html#beta">Read the family guide</a>
+      <p class="overline">Now available on iPhone and iPad</p>
+      <h1 id="welcome">Little steps. Big achievements.</h1>
+      <p class="lead">Help your child build positive habits, become more independent and celebrate everyday achievements. Plan family activities, create daily routines and turn completed tasks into rewarding adventures.</p>
+      <!-- Replace this text CTA with Apple's official download badge before release. -->
+      <a class="button" href="https://apps.apple.com/app/id6792452426">Download on the App Store</a>
+      <p class="availability">Exclusively available on iPhone and iPad. Not currently available on Android or the web.</p>
+      <a class="guide-link" href="support.html">Read the family guide</a>
     </div>
-    <svg viewBox="0 0 144 122" role="img" aria-labelledby="island-title" shape-rendering="crispEdges">
-      <title id="island-title">A yellow sprout with red boots waves beside a tulip on a floating island.</title>
-      <path fill="#80e9f8" d="M0 0h144v122H0z"/>
-      <path fill="#96f3f3" d="M0 42h144v80H0z"/>
-      <path fill="#adf9ec" d="M0 82h144v40H0z"/>
-      <path fill="#ffe55a" d="M19 9h9v2h3v3h2v8h-2v3h-3v2h-9v-2h-3v-3h-2v-8h2v-3h3z"/>
-      <path fill="#fffceb" d="M5 24h5v-3h6v-3h8v3h4v3h5v3H5zM96 16h6v-4h4V9h9v3h7v4h5v3H96zM10 101h6v-5h11v5h7v3H10zM108 95h9v-3h8v-4h7v4h5v3h4v3h-33z"/>
-      <path fill="#291d3d" d="M16 65h112v16h-6v6h-8v5h-11v6H92v6H80v4H62v-4H47v-6H37v-5H26v-6H16z"/>
-      <path fill="#bb614c" d="M18 69h108v10h-6v6h-8v5h-11v6H90v6H78v4H64v-4H49v-6H39v-5H28v-6H18z"/>
-      <path fill="#ef9a61" d="M22 75h99v6h-6v6h-6v-6h-6v11H91v7h-7V88h-8v12H65v-8H55v6h-5V86h-7v5h-6V79h-4v6h-7v-6h-4z"/>
-      <path fill="#291d3d" d="M31 43h81v3h9v5h7v6h4v6h4v13h-5v5h-9v4h-11v3H98v3H49v-2H35v-4H20v-5h-8v-5H8V59h4v-6h7v-6h12z"/>
-      <path fill="#3aa771" d="M32 45h79v3h9v5h6v6h4v6h4v9h-5v5h-9v4h-11v3H96v3H51v-2H37v-4H22v-5h-8v-5h-4V61h4v-6h7v-6h11z"/>
-      <path fill="#a0fba3" d="M32 45h79v3h9v5h6v6h4v6h3v7h-7v5h-9v4h-13v3H94v2H52v-2H39v-3H25v-5h-8v-5h-6v-9h4v-6h7v-6h10z"/>
-      <path fill="#4dc983" d="M25 65h3v2h2v-5h2v4h3v3H25zm87 4h3v-4h2v4h3v2h-8zM81 49h3v-3h2v3h3v3h-8zM40 78h6v2h-6z"/>
-      <path fill="#fffceb" d="M21 57h2v2h2v2h-2v2h-2v-2h-2v-2h2zM98 72h2v2h2v2h-2v2h-2v-2h-2v-2h2zM121 59h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/>
-      <path fill="#ffa125" d="M21 59h2v2h-2zM98 74h2v2h-2zM121 61h2v2h-2z"/>
-      <path fill="#1e84aa" d="M67 83h15v28H67z"/>
-      <path fill="#3cded9" d="M63 83h22v4h-5v23H68V87h-5z"/>
-      <path fill="#fffde9" d="M68 84h12v2H68zm3 4h2v10h-2zm6 4h1v12h-1zm-16 18h5v-3h6v2h4v-2h5v3h5v3H61z"/>
-      <g transform="translate(93 24)">
-        <path fill="#291d3d" d="M8 0h7v3h7v16h-4v3h-5v10h2v-4h5v-3h6v7h-5v3h-8v7H9v-7H1v-3h-5v-7h6v3h5v4h2V22H4v-3H0V3h8z"/>
-        <path fill="#ff6762" d="M9 2h5v5h3V5h3v12h-4v3H6v-3H2V5h4v2h3z"/>
-        <path fill="#ffa9b0" d="M3 6h2v6H3zm6 5h5v7H9z"/>
-        <path fill="#4bb452" d="M10 22h2v11h5v-3h5v-3h2v4h-5v2h-7v7h-2v-7H3v-2h-5v-4h2v3h5v3h5z"/>
-      </g>
-      <g transform="translate(22 15)">
-        <path fill="#291d3d" d="M14 0h15v3h7v4h5v11h-2v4h5v12h-4v4H27v10h-7V38H5v-4H1V19h4V8h5V4h4z"/>
-        <path fill="#d67b42" d="M22 33h3v14h-3z"/>
-        <path fill="#39a858" d="M16 2h11v3h7v4h5v7h-2v8h5v8h-4v4H7v-4H3V21h4V10h5V6h4z"/>
-        <path fill="#8de04e" d="M16 2h11v3h7v4h5v7h-4v4h-7v4H11v6H3v-9h4V10h5V6h4z"/>
-        <path fill="#ff6762" d="M14 13h6v6h-6zm14 11h7v7h-7zM9 27h5v5H9z"/>
-        <path fill="#fff5c6" d="M15 14h2v2h-2zm14 11h2v2h-2zm-19 3h1v1h-1z"/>
-      </g>
-      <g transform="translate(52 31)">
-        <path fill="#36a76e" d="M3 47h35v3H3z"/>
-        <path fill="#291d3d" d="M4 0h11v3h4v4h3V3h4V0h11v7h-3v4H23v3h6v3h5v7h3v-5h5v10h-2v4h-5v6h-4v3h3v6H23v-4h-5v4H6v-6h4v-3H6v-3H0v-7h4v-7h4v-5h5v-3h6v-3H8V8H4z"/>
-        <path fill="#77d946" d="M6 2h7v3h4v4H9V6H6zm18 3h4V2h7v4h-3v3h-8z"/>
-        <path fill="#ffdf41" d="M14 16h13v3h5v8h6v-6h2v8h-2v2h-5v6h-5v4H13v-4H8v-3H2v-3h4v-7h4v-5h4z"/>
-        <path fill="#291d3d" d="M13 25h4v5h-4zm11 0h4v5h-4zm-6 6h6v4h-6z"/>
-        <path fill="#ff967d" d="M10 31h5v3h-5zm17 0h5v3h-5zm-7 2h3v2h-3z"/>
-        <path fill="#ff6559" d="M8 43h8v3H8zm17 0h7v3h-7z"/>
-      </g>
-    </svg>
+    <div class="hero-visual">
+      <!-- RELEASE BLOCKER: replace this placeholder with a genuine release-build screenshot, using fictional family data. -->
+      <div class="screenshot-placeholder">Actual Alba Kids app screenshot to be added before publication.</div>
+    </div>
   </section>
-  <aside class="testing" aria-label="Testing Alba">
+  <aside class="testing" aria-label="Made for families">
     <div>
-      <h2>Start with a practice family</h2>
-      <p>Use your own guardian email. Make up family names, schedules and check-in answers. For photo tasks, take a picture of a toy and keep people and personal details out of view.</p>
+      <h2>For parents and guardians</h2>
+      <p>Organise family events and everyday tasks, review progress and celebrate your child's achievements together.</p>
     </div>
     <div>
-      <h2>Already testing Alba?</h2>
-      <p>Update Alba 1.1 in TestFlight and sign in with the same beta account. Coming from <a href="support.html#build-34">Alba 1.0</a>? Create a separate beta account. Your original family and progress stay in 1.0.</p>
+      <h2>For children aged 5–11</h2>
+      <p>In Kid Mode, children can see what’s next, tick off their tasks, earn coins and decorate their own floating island.</p>
     </div>
   </aside>
   <section aria-labelledby="swim">
@@ -223,16 +191,16 @@
   </section>
   <div class="about">
     <section aria-labelledby="access">
-      <h2 id="access">What’s included in the beta?</h2>
-      <p>Families in Singapore can test Alba in English. Pro is included at no charge until <time datetime="2027-03-22T08:00:00+08:00">22 March 2027 at 8 am Singapore time</time>. There’s no subscription or automatic renewal.</p>
-      <p>Pro supports up to six children and four guardians, including the owner. When beta access ends, Free supports one guardian and one active child of the owner’s choice. Other profiles and their progress stay saved.</p>
+      <h2 id="access">Made for everyday family life</h2>
+      <!-- RELEASE CHECK: confirm storefront availability and public Free/Pro entitlement before adding plan or pricing claims. -->
+      <p>Keep family schedules, tasks, rewards and progress together in one place, with a dedicated Kid Mode for children and guardian controls for adults.</p>
       <p>Planner works on its own. The optional <a href="support.html#connections">Google Calendar pilot</a> requires a separate invitation, even with Pro.</p>
     </section>
     <section aria-labelledby="privacy">
       <h2 id="privacy">Who can see your family’s day?</h2>
       <p>Guardians must be 18 or older. Only a parent or legal guardian can add a child. Children use Kid Mode without an email address. A Parent PIN protects guardian controls.</p>
       <p>Invite only trusted adults. All active guardians can see schedules, tasks, photos and progress. <a href="privacy.html#mood">Mood check-ins</a> are off by default. Once enabled, children can share a feeling or skip each day. All active guardians can see shared answers for up to eight weeks.</p>
-      <p>Alba has no ads, cross-app tracking, chat or coin packs. Apple may collect TestFlight diagnostics. We use <a href="privacy.html#review">aggregate activity counts and automated review of optional feedback</a> to improve Alba.</p>
+      <p>Alba has no ads, cross-app tracking, chat or coin packs. Apple may collect diagnostics. We use <a href="privacy.html#review">aggregate activity counts and automated review of optional feedback</a> to improve Alba.</p>
       <p><a href="privacy.html#retention">Learn how to remove family data</a>.</p>
     </section>
   </div>
