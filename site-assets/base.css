@@ -1,0 +1,67 @@
+@font-face {
+  font-family: Nunito;
+  src: url("nunito-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 1000;
+  font-display: swap;
+}
+:root {
+  color-scheme: light dark;
+  --bg: #fffdf7;
+  --card: #fff;
+  --text: #202e46;
+  --muted: #43536a;
+  --brand: #07664b;
+  --wash: #e1f5eb;
+  --line: #d6e3db;
+  --sky: #bfeede;
+  --sun: #ffca49;
+  --shadow: #26384622;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141c35;
+    --card: #202b49;
+    --text: #fffdf5;
+    --muted: #ced8ed;
+    --brand: #79e7bd;
+    --wash: #213b48;
+    --line: #445172;
+    --sky: #255360;
+    --shadow: #04071377;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  width: min(100% - 2.5rem, 72rem);
+  margin: 0 auto;
+  background: var(--bg);
+  color: var(--text);
+  font: 500 1.0625rem/1.6 Nunito, ui-rounded, system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+a { color: var(--brand); text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: .14em; }
+:focus-visible { outline: .2rem solid var(--brand); outline-offset: .24rem; }
+[id] { scroll-margin-top: 1rem; }
+h1, h2, h3, h4 { line-height: 1.2; text-wrap: balance; letter-spacing: -.025em; font-weight: 850; }
+strong { font-weight: 800; }
+header, header nav, header a { display: flex; align-items: center; }
+header {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .2rem .8rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+header nav { gap: clamp(1rem, 3vw, 2.2rem); flex-wrap: wrap; }
+header a { color: var(--text); font-weight: 800; min-height: 2.75rem; text-decoration: none; }
+header nav a:is(:hover, [aria-current]) { color: var(--brand); text-decoration: underline .14em; }
+.brand { gap: .5rem; font-size: 1.75rem; font-weight: 900; letter-spacing: -.035em; }
+.brand img { width: 2.5rem; height: auto; }
+@media (max-width: 32rem) {
+  header { padding-block: .65rem; }
+  header nav { font-size: .95rem; gap: .95rem; }
+  .brand { font-size: 1.35rem; gap: .32rem; }
+  .brand img { width: 2rem; }
+}
