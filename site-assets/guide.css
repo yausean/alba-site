@@ -1,0 +1,39 @@
+main { max-width: 46rem; margin: clamp(2rem, 5vw, 3rem) auto 0; }
+h1 { font-size: clamp(2rem, 5vw, 2.75rem); letter-spacing: -.025em; margin: 0 0 .25rem; }
+h2 { font-size: 1.55rem; margin: 2.25rem 0 .6rem; color: var(--brand); }
+h3 { font-size: 1.2rem; color: var(--brand); margin: 1.4rem 0 .4rem; }
+.updated { color: var(--muted); font-size: .95rem; margin: 0 0 1rem; }
+.lede { font-size: 1.05rem; }
+ol { padding-left: 1.4rem; }
+ul { padding-left: 1.2rem; }
+li { margin: .35rem 0; }
+table { width: 100%; border-collapse: collapse; margin: .75rem 0; font-size: .95rem; }
+th, td { text-align: left; padding: .55rem .5rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; }
+.box {
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: 14px; padding: 1rem 1.15rem; margin: 1.25rem 0;
+}
+.scroll { overflow-x: auto; }
+footer { max-width: 46rem; margin: 3rem auto; color: var(--muted); font-size: .9rem; }
+h4 { font-size: 1rem; margin: 1.4rem 0 .4rem; }
+main nav { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+main nav a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+nav.box {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  background: var(--wash); padding-block: .65rem;
+}
+nav.box a { font-weight: 650; line-height: 1.3; }
+@media (max-width: 42rem) {
+  nav.box { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .25rem .75rem; font-size: .98rem; }
+}
+@media (max-width: 21rem) { nav.box { grid-template-columns: 1fr; } }
+.box > :first-child { margin-top: 0; }
+.box > :last-child { margin-bottom: 0; }
+section { margin-block: 2rem; border-top: 1px solid var(--line); }
+section h2 { margin-top: 1.75rem; }
+h2 + p, h3 + p, h4 + p { margin-top: .4rem; }
+.return { margin-block: 1.5rem 0; font-size: .95rem; }
+.archive { border-top: 3px solid var(--brand); margin-top: 3rem; }
+h2:target, h3:target, h4:target { text-decoration: underline; text-underline-offset: .2em; }
+@media print { nav, .return { display: none; } h2, h3, h4 { break-after: avoid; } }

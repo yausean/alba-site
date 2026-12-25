@@ -4,112 +4,150 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alba Kids · Family plans and rewards for iPhone and iPad</title>
-<meta name="description" content="Alba Kids helps families plan activities, build positive habits and celebrate achievements. Available exclusively on iPhone and iPad.">
+<meta name="description" content="Plan family activities and daily routines with Alba Kids. Children tick off tasks, earn coins and decorate a floating island. Only on iPhone and iPad.">
+<link rel="icon" href="site-assets/sprout.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site-assets/base.css">
 <style>
-  :root {
-    color-scheme: light dark;
-    --paper: #fffdf7;
-    --card: #fff;
-    --ink: #202e46;
-    --muted: #47576a;
-    --brand: #086549;
-    --wash: #dcf3e9;
-    --rule: #d7e2d9;
-    --button: #087354;
-    --on-button: #fff;
+  h1, h2, h3, p { margin: 0; }
+  h1 {
+    margin: 1.25rem 0;
+    font-size: clamp(2.6rem, 6.1vw, 5.15rem);
+    font-weight: 900;
+    line-height: 1.04;
+    letter-spacing: -.03em;
   }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --paper: #141c35;
-      --card: #202b49;
-      --ink: #fffdf5;
-      --muted: #ced8ed;
-      --brand: #79e7bd;
-      --wash: #284357;
-      --rule: #445172;
-      --button: #79e7bd;
-      --on-button: #123a37;
-    }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0 auto;
-    width: min(100% - 2.5rem, 68rem);
-    background: var(--paper);
-    color: var(--ink);
-    font: 1.0625rem/1.6 ui-rounded, -apple-system, system-ui, sans-serif;
-    overflow-wrap: anywhere;
-  }
-  a { color: var(--brand); text-underline-offset: .2em; }
-  a:hover { text-decoration-thickness: .15em; }
-  :focus-visible { outline: .2rem solid var(--brand); outline-offset: .2rem; }
-  header, nav, footer {
-    display: flex;
-    flex-wrap: wrap;
+  h1 span { color: var(--brand); }
+  h2 { font-size: clamp(2rem, 3.65vw, 3rem); font-weight: 900; line-height: 1.12; letter-spacing: -.025em; }
+  h3 { margin: 1rem 0 .45rem; font-size: 1.4rem; }
+  p { color: var(--muted); }
+  .hero, .family, .privacy {
+    display: grid;
     align-items: center;
-    justify-content: space-between;
-    gap: .25rem 1.4rem;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+    gap: clamp(2rem, 4vw, 4rem);
+    padding-block: clamp(3rem, 6vw, 5.5rem);
   }
-  header, footer { padding: 1rem 0; }
-  header { border-bottom: 1px solid var(--rule); }
-  header a, footer a { display: inline-flex; align-items: center; min-height: 2.8rem; font-weight: 650; }
-  .brand { gap: .5rem; color: var(--ink); font-size: 1.6rem; font-weight: 850; letter-spacing: -.05em; text-decoration: none; }
-  main { margin: clamp(2rem, 6vw, 4rem) auto; }
-  h1, h2, h3 { line-height: 1.18; text-wrap: balance; letter-spacing: -.025em; }
-  h1 { margin: .45rem 0 1rem; font-weight: 830; font-size: clamp(2.5rem, 6vw, 4.25rem); line-height: 1.05; }
-  h2 { font-size: clamp(1.6rem, 3vw, 2rem); margin: 0 0 1rem; }
-  h3 { font-size: 1.25rem; margin: .5rem 0; }
-  p { margin: 0 0 1rem; }
-  p:last-child { margin-bottom: 0; }
-  .overline { margin: 0; font-size: .9rem; font-weight: 750; color: var(--brand); }
-  .lead { font-size: 1.2rem; line-height: 1.5; color: var(--muted); }
-  footer { margin: 3rem 0 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .96rem; }
-  @media (max-width: 32rem) { header { gap: .1rem .85rem; } nav { gap: .75rem; } }
-  main > * + * { margin-top: clamp(2rem, 5vw, 3.5rem); }
-  .hero, .steps, .testing, .about { display: grid; gap: 1rem; }
-  .hero { align-items: center; gap: clamp(1.6rem, 4vw, 3rem); }
-  .hero-visual { display: grid; gap: 1rem; justify-items: center; }
-  .hero-visual img { display: block; width: min(100%, 18rem); height: auto; border-radius: 1rem; }
-  .screenshot-placeholder { display: grid; place-items: center; min-height: 18rem; padding: 2rem; width: 100%; border: 1px dashed var(--rule); border-radius: 1.5rem; color: var(--muted); text-align: center; }
-  .availability { margin-top: .8rem; font-size: .95rem; color: var(--muted); }
-  .guide-link { display: inline-block; margin-top: .6rem; }
-  .button {
+  .hero { padding-block: clamp(2.8rem, 5vw, 4.4rem); }
+  .availability {
     display: inline-flex;
-    padding: .8rem 1.45rem;
-    margin-top: .4rem;
-    background: var(--button);
-    color: var(--on-button);
-    border-radius: 2rem;
-    font-weight: 700;
-    text-decoration: none;
+    gap: .55rem;
+    align-items: center;
+    font-size: 1rem;
+    line-height: 1.3;
+    color: var(--brand);
+    font-weight: 850;
   }
-  .button:hover { text-decoration: underline; }
-  .testing { background: var(--wash); padding: clamp(1.2rem, 3vw, 2rem); border-radius: 1.2rem; }
-  .testing h2 { font-size: 1.35rem; margin-bottom: .5rem; }
-  .steps { margin: 1.3rem 0 1.25rem; padding: 0; list-style: none; }
-  .steps + p { max-width: 48rem; }
-  .steps li { background: var(--card); padding: clamp(1.1rem, 2vw, 1.5rem); border-radius: 1.2rem; border: 1px solid var(--rule); }
-  .steps .overline { display: flex; align-items: center; gap: .65rem; }
-  .steps svg { flex: none; width: 2rem; height: 2rem; }
-  .about { border-top: 1px solid var(--rule); padding-top: 2rem; gap: 2rem; }
-  @media (min-width: 48rem) {
-    .hero, .testing, .about { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .testing, .about { gap: clamp(2rem, 5vw, 4rem); }
-    .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .lead { font-size: clamp(1.14rem, 1.68vw, 1.35rem); max-width: 35ch; line-height: 1.55; }
+  .actions { display: flex; gap: .75rem 1.8rem; flex-wrap: wrap; align-items: center; margin-top: 2rem; }
+  .store, .store img { display: block; }
+  .store img { width: 10.5rem; height: auto; }
+  .guide {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    font-weight: 850;
+    text-decoration: none;
+    min-height: 2.75rem;
+  }
+  .guide span { font-size: 1.3em; }
+  .guide:hover { text-decoration: underline; }
+  .screens {
+    display: grid;
+    position: relative;
+    isolation: isolate;
+    grid-template-columns: 40% 40%;
+    justify-content: center;
+    align-items: start;
+    column-gap: 5%;
+  }
+  .kids::before, .sky {
+    position: absolute;
+    z-index: -1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 100%;
+  }
+  .kids::before { content: ""; aspect-ratio: 1; background: var(--sky); border-radius: 50%; }
+  .sky { width: min(109%, 100% + 2rem); pointer-events: none; }
+  .shot {
+    display: block;
+    border-radius: 14% / 6.5%;
+    box-shadow: 0 0 0 2px var(--text), 0 1rem 2rem var(--shadow);
+    cursor: zoom-in;
+  }
+  .shot img { display: block; width: 100%; height: auto; border-radius: inherit; }
+  .shot:hover { outline: 3px solid var(--brand); outline-offset: 4px; }
+  .kids .shot:last-child { margin-top: 24%; }
+  .story {
+    background: var(--wash);
+    border-radius: 2rem;
+    padding: clamp(2rem, 4vw, 3.25rem);
+  }
+  .story h2 { text-align: center; }
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1.75rem, 4vw, 3.6rem);
+    list-style: none;
+    margin: 2.15rem 0 0;
+    padding: 0;
+  }
+  .steps svg { display: block; width: 2.65rem; height: auto; }
+  .family { grid-template-columns: 1.28fr 1fr; gap: clamp(2rem, 6vw, 5.5rem); }
+  .family h3 { margin-top: 1.55rem; }
+  .family .guide { margin-top: .6rem; }
+  .grownups { grid-template-columns: 57% 36%; align-items: center; justify-content: start; }
+  .tablet { border-radius: 5% / 3.45%; }
+  .privacy { border-block: 1px solid var(--line); align-items: start; grid-template-columns: .85fr 1.3fr; }
+  .privacy p + p { margin-top: 1rem; }
+  footer { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem 2rem; padding-block: 2rem; }
+  footer strong { margin-right: auto; font-size: 1.3rem; }
+  footer a { font-weight: 700; }
+  footer small { color: var(--muted); font-size: .85rem; width: 100%; }
+  @media(max-width: 64rem) {
+    .actions { gap: 1rem 1.25rem; }
+    .store img { width: 9rem; }
+    .guide { font-size: 1rem; }
+    .family { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  }
+  @media(max-width: 50rem) {
+    .hero, .family, .privacy { grid-template-columns: minmax(0, 1fr); }
+    .hero { text-align: center; padding-block: 2.5rem 3.5rem; gap: 2.5rem; }
+    .intro { max-width: 33rem; margin: auto; }
+    h1 { font-size: clamp(2.75rem, 12vw, 4.6rem); margin: 1rem 0; }
+    .lead { margin: auto; }
+    .actions { justify-content: center; margin-top: 1.5rem; }
+    .screens { width: min(100%, 30rem); margin: auto; }
+    .steps { grid-template-columns: minmax(0, 1fr); }
+    .steps li { display: grid; column-gap: 1rem; grid-template-columns: auto 1fr; }
+    .steps h3 { margin-top: 0; }
+    .steps svg { grid-row: span 2; width: 2.25rem; }
+    .grownups { order: 1; }
+    .privacy { gap: 1rem; }
+    footer { flex-direction: column; align-items: flex-start; }
+  }
+  @media(max-width: 30rem) {
+    .hero { padding-top: 2rem; gap: 2rem; }
+    .kids { grid-template-columns: 43% 43%; }
+    .availability { font-size: .92rem; }
+    .lead { font-size: 1.08rem; text-wrap: pretty; }
+    .guide { font-size: .95rem; }
+    .actions { column-gap: 1rem; }
+    .story { padding: 1.75rem 1.25rem; border-radius: 1.3rem; }
+    .steps { margin-top: 1.75rem; }
+    .steps li { align-items: center; gap: .5rem .8rem; }
+    .steps h3 { margin: 0; font-size: 1.25rem; }
+    .steps p { grid-column: 1 / -1; }
+    .steps svg { grid-row: auto; width: 2rem; }
   }
 </style>
+
 </head>
 <body>
 <header>
-  <a class="brand" href="index.html" aria-label="Alba home" aria-current="page">
-    <svg aria-hidden="true" width="36" height="36" viewBox="0 0 18 18">
-      <path fill="#291d3d" d="M2 1h5v1h2v1h1V2h2V1h5v3h-1v1h-2v1h-4v1h3v2h2v2h2v4h-3v2h-4v-1H8v1H4v-2H1v-4h2V9h2V7h3V6H5V5H3V4H2z"/>
-      <path fill="#76d54b" d="M3 2h4v1h1v2H5V4H4V3H3zm8 1h2V2h3v2h-2v1h-3z"/>
-      <path fill="#ffdf41" d="M6 8h6v2h2v2h2v2H2v-2h2v-2h2z"/>
-      <path fill="#291d3d" d="M6 10h1v2H6zm5 0h1v2h-1zm-3 2h2v1H8z"/>
-      <path fill="#ff6559" d="M5 15h2v1H5zm6 0h2v1h-2z"/>
-    </svg>
-    Alba
+  <a class="brand" href="index.html" aria-label="Alba Kids home" aria-current="page">
+    <img src="site-assets/sprout.svg" alt="" aria-hidden="true" width="40" height="40">Alba Kids
   </a>
   <nav aria-label="Family resources">
     <a href="support.html">Support</a>
@@ -118,97 +156,113 @@
 </header>
 <main>
   <section class="hero" aria-labelledby="welcome">
-    <div>
-      <p class="overline">Now available on iPhone and iPad</p>
-      <h1 id="welcome">Little steps. Big achievements.</h1>
-      <p class="lead">Help your child build positive habits, become more independent and celebrate everyday achievements. Plan family activities, create daily routines and turn completed tasks into rewarding adventures.</p>
-      <!-- Replace this text CTA with Apple's official download badge before release. -->
-      <a class="button" href="https://apps.apple.com/app/id6792452426">Download on the App Store</a>
-      <p class="availability">Exclusively available on iPhone and iPad. Not currently available on Android or the web.</p>
-      <a class="guide-link" href="support.html">Read the family guide</a>
+    <div class="intro">
+      <p class="availability">
+        <svg aria-hidden="true" viewBox="0 0 16 16" width="20" height="20" shape-rendering="crispEdges">
+          <path fill="currentColor" d="M0 6h2v2h2v2h2V8h2V6h2V4h2V2h4v4h-2v2h-2v2h-2v2H8v2H4v-2H2v-2H0z"/>
+        </svg>
+        Available only on iPhone and iPad
+      </p>
+      <h1 id="welcome">Little steps.<br><span>Big rewards.</span></h1>
+      <p class="lead">Plan family routines with Alba&nbsp;Kids. Children tick off tasks, earn coins and decorate their own floating island.</p>
+      <div class="actions">
+        <a class="store" href="https://apps.apple.com/app/id6792452426">
+          <img src="site-assets/download-on-the-app-store.svg" width="168" height="56" alt="Download Alba Kids on the App Store">
+        </a>
+        <a class="guide" href="support.html">Family guide <span aria-hidden="true">→</span></a>
+      </div>
     </div>
-    <div class="hero-visual">
-      <!-- RELEASE BLOCKER: replace this placeholder with a genuine release-build screenshot, using fictional family data. -->
-      <div class="screenshot-placeholder">Actual Alba Kids app screenshot to be added before publication.</div>
+    <div class="screens kids">
+      <svg class="sky" aria-hidden="true" viewBox="0 0 560 560" shape-rendering="crispEdges">
+        <g fill="var(--sun)">
+          <path d="M0 -19h6v12h6v6h12v6H12v6H6v12H0V11h-6V5h-12v-6h12v-6h6z" transform="translate(320 27)"/>
+          <path d="M22 424h6v12h6v6h12v6H34v6h-6v12h-6v-12h-6v-6H4v-6h12v-6h6zM525 102h6v9h9v6h-9v9h-6v-9h-9v-6h9z"/>
+        </g>
+        <path fill="var(--brand)" d="M356 43h6v8h8v6h-8v8h-6v-8h-8v-6h8zM32 128h5v8h8v5h-8v8h-5v-8h-8v-5h8zM248 524h5v9h9v5h-9v9h-5v-9h-9v-5h9z"/>
+        <path fill="var(--bg)" d="M4 213h15v-12h12v-9h24v9h10v12h17v10H4zM483 361h19v-16h10v-9h26v9h10v16h12v12h-77z"/>
+      </svg>
+      <a class="shot" href="site-assets/alba-iphone-my-day.webp" aria-label="View My day at full size">
+        <img src="site-assets/alba-iphone-my-day.webp" width="1206" height="2622" fetchpriority="high"
+          alt="My day on iPhone. Mia has finished two of seven tasks and can earn two coins for packing her goggles.">
+      </a>
+      <a class="shot" href="site-assets/alba-iphone-my-world.webp" aria-label="View My world at full size">
+        <img src="site-assets/alba-iphone-my-world.webp" width="1206" height="2622" fetchpriority="high"
+          alt="My world on iPhone. Pip the otter explores Meadow Island among trees, flowers and a tent.">
+      </a>
     </div>
   </section>
-  <aside class="testing" aria-label="Made for families">
-    <div>
-      <h2>For parents and guardians</h2>
-      <p>Organise family events and everyday tasks, review progress and celebrate your child's achievements together.</p>
-    </div>
-    <div>
-      <h2>For children aged 5–11</h2>
-      <p>In Kid Mode, children can see what’s next, tick off their tasks, earn coins and decorate their own floating island.</p>
-    </div>
-  </aside>
-  <section aria-labelledby="swim">
-    <h2 id="swim">Try a day at the pool</h2>
-    <p>Check each child’s schedule on Today. In Kid Mode, children can look ahead in My week and tick off today’s tasks in My day.</p>
+
+  <section class="story" aria-labelledby="swim">
+    <h2 id="swim">A day at the pool</h2>
     <ol class="steps">
       <li>
-        <p class="overline">
-          <svg aria-hidden="true" viewBox="0 0 16 16" shape-rendering="crispEdges">
+        <svg aria-hidden="true" viewBox="0 0 16 16" shape-rendering="crispEdges">
             <path fill="#291d3d" d="M1 2h2V0h2v2h6V0h2v2h2v1h1v12h-1v1H1v-1H0V3h1z"/>
             <path fill="#ff6762" d="M1 3h2v1h2V3h6v1h2V3h2v3H1z"/>
             <path fill="#fffceb" d="M1 7h14v8H1z"/>
             <path fill="#087354" d="M3 9h2v2H3zm4 0h2v2H7zm4 0h2v2h-2zm-8 3h2v2H3zm4 0h2v2H7z"/>
           </svg>
-          Before the lesson
-        </p>
-        <h3>Plan for two</h3>
-        <p>In Planner, add one swimming lesson for both children. Give each a “Pack goggles” task worth 2 coins. If the lesson moves, edit the event once for everyone.</p>
+        <h3>Plan the lesson</h3>
+        <p>Add one swimming lesson for Mia and Leo in Planner. If the time changes, update it once for both children.</p>
       </li>
       <li>
-        <p class="overline">
-          <svg aria-hidden="true" viewBox="0 0 16 16" shape-rendering="crispEdges">
+        <svg aria-hidden="true" viewBox="0 0 16 16" shape-rendering="crispEdges">
             <path fill="#291d3d" d="M5 0h6v1h2v2h2v2h1v6h-1v2h-2v2h-2v1H5v-1H3v-2H1v-2H0V5h1V3h2V1h2z"/>
             <path fill="#ffa125" d="M5 1h6v1h2v2h1v2h1v5h-1v1h-2v2h-2v1H6v-1H4v-2H2v-1H1V5h1V3h2V2h1z"/>
             <path fill="#ffdf41" d="M5 1h6v1h1v1h1v2h1v5h-2v2h-2v1H5v-1H3v-2H1V5h1V3h2V2h1z"/>
             <path fill="#fffceb" d="M4 2h5v1H5v1H4v2H2V4h1V3h1z"/>
             <path fill="#bc601d" d="M7 4h2v7H7z"/>
           </svg>
-          Back home
-        </p>
-        <h3>Tick off the last task</h3>
-        <p>In My day, tick off “Hang up your towel” to see fireworks or a still banner with Reduce Motion. If the task needs review, coins arrive after a guardian approves it.</p>
+        <h3>Pack the goggles</h3>
+        <p>In Kid Mode, Mia ticks off “Pack goggles” for two coins. If a task needs your approval, the coins arrive after you review it.</p>
       </li>
       <li>
-        <p class="overline">
-          <svg aria-hidden="true" viewBox="0 0 16 16" shape-rendering="crispEdges">
+        <svg aria-hidden="true" viewBox="0 0 16 16" shape-rendering="crispEdges">
             <path fill="#291d3d" d="M5 0h6v1h2v2h1v6h-1v1h-1v6h-2v-1H9v-1H7v1H6v1H4v-6H3V9H2V3h1V1h2z"/>
             <path fill="#ff6762" d="M5 11h6v3h-1v-1H6v1H5z"/>
             <path fill="#ffdf41" d="M5 1h6v1h1v2h1v4h-1v1h-1v1H5V9H4V8H3V4h1V2h1z"/>
             <path fill="#087354" d="M10 3h2v2h-1v1h-1v1H9v1H7V7H6V6H5V4h2v1h1v1h1V4h1z"/>
           </svg>
-          Before bed
-        </p>
-        <h3>Celebrate a new skill</h3>
-        <p>Look back at the week together in Progress. Did your child swim a whole length? Confirm the skill in Rewards → Skills to give them a badge.</p>
+        <h3>Celebrate a first</h3>
+        <p>Leo swims a whole length on his own. Confirm the skill in Rewards to give him a badge his island companion can wear.</p>
       </li>
     </ol>
-    <p>Children can save for a family reward or use coins to buy decorations, expand their land and unlock four more islands. Return trips are free. Their companion grows after 5 days with approved tasks and again after 14. <a href="support.html#world">Explore My world</a>.</p>
   </section>
-  <div class="about">
-    <section aria-labelledby="access">
-      <h2 id="access">Made for everyday family life</h2>
-      <!-- RELEASE CHECK: confirm storefront availability and public Free/Pro entitlement before adding plan or pricing claims. -->
-      <p>Keep family schedules, tasks, rewards and progress together in one place, with a dedicated Kid Mode for children and guardian controls for adults.</p>
-      <p>Planner works on its own. The optional <a href="support.html#connections">Google Calendar pilot</a> requires a separate invitation, even with Pro.</p>
-    </section>
-    <section aria-labelledby="privacy">
-      <h2 id="privacy">Who can see your family’s day?</h2>
-      <p>Guardians must be 18 or older. Only a parent or legal guardian can add a child. Children use Kid Mode without an email address. A Parent PIN protects guardian controls.</p>
-      <p>Invite only trusted adults. All active guardians can see schedules, tasks, photos and progress. <a href="privacy.html#mood">Mood check-ins</a> are off by default. Once enabled, children can share a feeling or skip each day. All active guardians can see shared answers for up to eight weeks.</p>
-      <p>Alba has no ads, cross-app tracking, chat or coin packs. Apple may collect diagnostics. We use <a href="privacy.html#review">aggregate activity counts and automated review of optional feedback</a> to improve Alba.</p>
-      <p><a href="privacy.html#retention">Learn how to remove family data</a>.</p>
-    </section>
-  </div>
+
+  <section class="family" aria-labelledby="access">
+    <div class="screens grownups">
+      <a class="shot tablet" href="site-assets/alba-ipad-planner.webp" aria-label="View Planner at full size">
+        <img src="site-assets/alba-ipad-planner.webp" alt="Planner on iPad shows Mia’s week, the lesson she shares with Leo and the tasks she can move to another day."
+          width="1668" height="2420" loading="lazy">
+      </a>
+      <a class="shot" href="site-assets/alba-iphone-today.webp" aria-label="View Today at full size">
+        <img src="site-assets/alba-iphone-today.webp" alt="Today on iPhone shows each child’s task progress, coin balance and a bell for requests."
+          width="1206" height="2622" loading="lazy">
+      </a>
+    </div>
+    <div>
+      <h2 id="access">One plan, two ways to see it</h2>
+      <h3>For parents and guardians</h3>
+      <p>See each child’s day at a glance in Today. Add repeating tasks, move a single chore or check the week ahead in <a href="support.html#connections">Planner</a>.</p>
+      <h3>For children</h3>
+      <p>Tap the sprout to switch to Kid Mode. Children check what’s next in My day, then decide whether to save for a family reward or spend coins on their island.</p>
+      <a class="guide" href="support.html#world">Explore coins and My world <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+  <section class="privacy" aria-labelledby="privacy">
+    <h2 id="privacy">Who can see your family’s day?</h2>
+    <div>
+      <p>Children use Kid Mode without an email address. A Parent PIN protects guardian controls. Only a parent or legal guardian can add a child.</p>
+      <p>Invite only adults you trust. All active guardians can see schedules, task photos, progress and shared feelings. <a href="privacy.html#mood">Mood check-ins</a> are off by default. Children can always skip them.</p>
+      <p>Alba has no ads or cross-app tracking. Read about <a href="privacy.html#review">usage counts and feedback review</a> or <a href="privacy.html#retention">how to delete family data</a>.</p>
+    </div>
+  </section>
 </main>
 <footer>
-  <span>Alba for families</span>
+  <strong>Alba Kids</strong>
   <a href="mailto:support@way2goalba.com">support@way2goalba.com</a>
   <a href="mailto:privacy@way2goalba.com">privacy@way2goalba.com</a>
+  <small>Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</small>
 </footer>
 </body>
 </html>
