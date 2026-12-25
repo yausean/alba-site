@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alba Kids · Family plans and rewards for iPhone and iPad</title>
-<meta name="description" content="Plan family activities and daily routines with Alba Kids. Children tick off tasks, earn coins and decorate a floating island. Only on iPhone and iPad.">
+<meta name="description" content="Alba Kids is coming to iPhone and iPad. Plan family routines, celebrate completed tasks and help children build their own floating island.">
 <link rel="icon" href="site-assets/sprout.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site-assets/base.css">
 <style>
@@ -38,9 +38,14 @@
     font-weight: 850;
   }
   .lead { font-size: clamp(1.14rem, 1.68vw, 1.35rem); max-width: 35ch; line-height: 1.55; }
-  .actions { display: flex; gap: .75rem 1.8rem; flex-wrap: wrap; align-items: center; margin-top: 2rem; }
-  .store, .store img { display: block; }
-  .store img { width: 10.5rem; height: auto; }
+  .actions { margin-top: 2rem; }
+  .actions .guide {
+    border-radius: 1rem;
+    background: var(--brand);
+    color: var(--bg);
+    padding: .65rem 1.35rem;
+    max-width: 100%;
+  }
   .guide {
     display: inline-flex;
     align-items: center;
@@ -106,8 +111,6 @@
   footer a { font-weight: 700; }
   footer small { color: var(--muted); font-size: .85rem; width: 100%; }
   @media(max-width: 64rem) {
-    .actions { gap: 1rem 1.25rem; }
-    .store img { width: 9rem; }
     .guide { font-size: 1rem; }
     .family { grid-template-columns: 1fr 1fr; gap: 2rem; }
   }
@@ -117,7 +120,7 @@
     .intro { max-width: 33rem; margin: auto; }
     h1 { font-size: clamp(2.75rem, 12vw, 4.6rem); margin: 1rem 0; }
     .lead { margin: auto; }
-    .actions { justify-content: center; margin-top: 1.5rem; }
+    .actions { margin-top: 1.5rem; }
     .screens { width: min(100%, 30rem); margin: auto; }
     .steps { grid-template-columns: minmax(0, 1fr); }
     .steps li { display: grid; column-gap: 1rem; grid-template-columns: auto 1fr; }
@@ -133,7 +136,6 @@
     .availability { font-size: .92rem; }
     .lead { font-size: 1.08rem; text-wrap: pretty; }
     .guide { font-size: .95rem; }
-    .actions { column-gap: 1rem; }
     .story { padding: 1.75rem 1.25rem; border-radius: 1.3rem; }
     .steps { margin-top: 1.75rem; }
     .steps li { align-items: center; gap: .5rem .8rem; }
@@ -161,15 +163,12 @@
         <svg aria-hidden="true" viewBox="0 0 16 16" width="20" height="20" shape-rendering="crispEdges">
           <path fill="currentColor" d="M0 6h2v2h2v2h2V8h2V6h2V4h2V2h4v4h-2v2h-2v2h-2v2H8v2H4v-2H2v-2H0z"/>
         </svg>
-        Available only on iPhone and iPad
+        Coming to iPhone and iPad
       </p>
       <h1 id="welcome">Little steps.<br><span>Big rewards.</span></h1>
       <p class="lead">Plan family routines with Alba&nbsp;Kids. Children tick off tasks, earn coins and decorate their own floating island.</p>
       <div class="actions">
-        <a class="store" href="https://apps.apple.com/app/id6792452426">
-          <img src="site-assets/download-on-the-app-store.svg" width="168" height="56" alt="Download Alba Kids on the App Store">
-        </a>
-        <a class="guide" href="support.html">Family guide <span aria-hidden="true">→</span></a>
+        <a class="guide" href="support.html">Explore the family guide <span aria-hidden="true">→</span></a>
       </div>
     </div>
     <div class="screens kids">
@@ -185,7 +184,7 @@
         <img src="site-assets/alba-iphone-my-day.webp" width="1206" height="2622" fetchpriority="high"
           alt="My day on iPhone. Mia has finished two of seven tasks and can earn two coins for packing her goggles.">
       </a>
-      <a class="shot" href="site-assets/alba-iphone-my-world.webp" aria-label="View My world at full size">
+      <a class="shot" id="island-title" href="site-assets/alba-iphone-my-world.webp" aria-label="View My world at full size">
         <img src="site-assets/alba-iphone-my-world.webp" width="1206" height="2622" fetchpriority="high"
           alt="My world on iPhone. Pip the otter explores Meadow Island among trees, flowers and a tent.">
       </a>

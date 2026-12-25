@@ -22,7 +22,7 @@
 <main>
 
 <h1>Alba Kids Privacy Policy</h1>
-<p class="updated">App Store edition · Version <time datetime="2026-12-25">25 December 2026</time> · <a href="#archive">TestFlight archive</a></p>
+<p class="updated">App Store preview · Version <time datetime="2026-12-25">25 December 2026</time> · <a href="#archive">Read the notice for your TestFlight build</a></p>
 <p class="lede">An adult sets up Alba. Children use profiles without their own email addresses
 or logins. All active guardians in a family can see that family’s plans, progress, task photos
 and any feelings a child shares.</p>
@@ -34,6 +34,7 @@ requests, email <a href="mailto:privacy@way2goalba.com">privacy@way2goalba.com</
 
 <nav class="box" aria-label="Privacy topics">
   <a href="#account">Accounts</a>
+  <a href="#purchases">Apple purchases</a>
   <a href="#family">Family access</a>
   <a href="#mood">Feelings</a>
   <a href="#photos">Photos</a>
@@ -76,6 +77,13 @@ choose for each family stay the same.</p>
 <p>Confirming <strong>Switch account</strong> signs you out on this device only. To return
 from Kid Mode to the current guardian’s screens, use the Parent PIN or verify the guardian
 account to reset it.</p>
+
+<h3 id="purchases">Apple purchases</h3>
+<p>If you subscribe, Apple handles payment and keeps your purchase history. Alba sends
+Apple a family identifier to match the purchase to your family. We store the owner and
+family identifiers, Apple transaction identifiers, plan, dates and renewal status in
+Supabase. We use them to verify purchases, restore access and apply subscription changes.
+Alba does not receive your card details. See <a href="support.html#billing">how to manage your subscription</a>.</p>
 
 <h3 id="family">Family access and children’s profiles</h3>
 <p>We use the family name, time zone, plan status, roles and invitation addresses to share
@@ -135,8 +143,20 @@ out of your message.</p>
 
 <h3 id="calendar">Calendar access</h3>
 <p>Planner uses the events your family enters in Alba. Signing in with Google gives Alba
-no access to your calendars. The invitation-only Google Calendar pilot has a
-<a href="#beta-calendar">separate notice about permissions, syncing and disconnection</a>.</p>
+no access to your calendars. Where sync is available, active guardians on Pro can give
+separate permission to connect a dedicated Google calendar for each child. Google sees
+the child’s nickname and event titles, dates, times, locations and cancellations. Edits
+and cancellations sync both ways across participating children’s calendars. Anyone with
+access to those calendars may see event details. We store an encrypted connection token
+and references to match events and resolve conflicts. Alba uses Google data for the features
+you choose. See the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API
+Services User Data Policy</a>, including its Limited Use requirements.</p>
+<p>The family owner or the guardian who connected the calendar can open
+<strong>Settings → Guides → Google Calendar</strong>, select the child and tap
+<strong>Disconnect</strong>. This removes the saved token and stops sync for that child
+across the family. An update in progress may finish. Existing events and matching references
+remain. <a href="https://support.google.com/accounts/answer/13533235">Revoke access in Google</a>
+and remove any Google copies separately.</p>
 
 <h3 id="alerts">Alerts and reminders</h3>
 <p>We use your preferences, device registration, push token, family membership, device mode
@@ -178,7 +198,7 @@ You can <a href="#choices">request removal</a> from a review as well as the inbo
   omit your message and contact details.</li>
   <li>Apple distributes Alba through the App Store and provides optional Apple sign-in. Apple and Expo deliver updates and
   optional notifications.</li>
-  <li>Google provides optional sign-in and support email.</li>
+  <li>Google provides optional sign-in, separately authorised calendar sync and support email.</li>
   <li>OpenAI provides ChatGPT for the private review described above.</li>
 </ul>
 <p>Providers may process IP addresses, request times, device and app versions and errors to
@@ -249,9 +269,8 @@ help with your account.</p>
 </section>
 
 <section class="archive" aria-labelledby="archive">
-<h2 id="archive">TestFlight archive</h2>
-<p>These notices cover earlier test versions. Check the build number beside Alba in
-TestFlight. If you installed Alba from the App Store, use the <a href="#top">App Store policy</a>.</p>
+<h2 id="archive">TestFlight privacy notices</h2>
+<p>Check the build number beside Alba in TestFlight and choose your version below.</p>
 <nav class="box" aria-label="TestFlight notices by build">
   <a href="#build-49">Build 49</a>
   <a href="#build-48">Build 48</a>
