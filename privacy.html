@@ -22,7 +22,11 @@
 <main>
 
 <h1>Alba Kids Privacy Policy</h1>
-<p class="updated">App Store preview · Version <time datetime="2026-12-25">25 December 2026</time> · <a href="#archive">Read the notice for your TestFlight build</a></p>
+<p class="updated">App Store preview · Version <time datetime="2026-12-25">25 December 2026</time></p>
+<p>Family plans and <a href="#reports">report retention</a> · Update prepared
+<time datetime="2027-01-01">1 January 2027</time>. These changes take effect when the upcoming
+release becomes available. See the guidance for <a href="#build-51">TestFlight builds 50 and 51</a>
+or <a href="#archive">earlier TestFlight builds</a>.</p>
 <p class="lede">An adult sets up Alba. Children use profiles without their own email addresses
 or logins. All active guardians in a family can see that family’s plans, progress, task photos
 and any feelings a child shares.</p>
@@ -36,6 +40,7 @@ requests, email <a href="mailto:privacy@way2goalba.com">privacy@way2goalba.com</
   <a href="#account">Accounts</a>
   <a href="#purchases">Apple purchases</a>
   <a href="#family">Family access</a>
+  <a href="#reports">Report history</a>
   <a href="#mood">Feelings</a>
   <a href="#photos">Photos</a>
   <a href="#calendar">Calendar</a>
@@ -70,10 +75,13 @@ identifier, verified email and profile details. If you use Sign in with Apple, A
 an account identifier and email address. Hide My Email gives Alba a private relay address.
 Use the email shown in Alba for invitations. We store passwords and PINs as hashes. Your session,
 selected profile, preferences and unfinished companion choice can stay on your device.</p>
-<p>Your first name is optional and private. Alba may suggest a given name from Google during
-setup. To remove a saved name, open <strong>Settings → My account → First name (optional)</strong>,
-clear it and tap <strong>Remove name</strong>. Your Google profile and the display name you
-choose for each family stay the same.</p>
+<p>During setup, we ask <strong>What should we call you?</strong> Your family will see this name.
+You can use a nickname or leave it blank for “Guardian”. Alba keeps this choice on your device
+until you create or join a family. You can change the name before you continue. We save the
+display name with your membership in that family.</p>
+<p>You can add a separate, private first name in <strong>Settings → My account → First name (optional)</strong>.
+To remove it, clear the field and tap <strong>Remove name</strong>. Changing or removing this
+private name leaves your family display names and Google profile unchanged.</p>
 <p>Confirming <strong>Switch account</strong> signs you out on this device only. To return
 from Kid Mode to the current guardian’s screens, use the Parent PIN or verify the guardian
 account to reset it.</p>
@@ -86,12 +94,17 @@ Supabase. We use them to verify purchases, restore access and apply subscription
 Alba does not receive your card details. See <a href="support.html#billing">how to manage your subscription</a>.</p>
 
 <h3 id="family">Family access and children’s profiles</h3>
+<p>Free allows up to two guardians and one active child. Pro allows up to four guardians
+and six children. Both limits include the family owner. When Pro ends, the owner can choose
+one other guardian and one child to keep active. Other profiles pause. A sole active co-guardian
+keeps access automatically. Previously paused guardians stay paused until the owner chooses them.</p>
 <p>We use the family name, time zone, plan status, roles and invitation addresses to share
 plans with the right people and show the correct day. Invite only trusted adults. Active
 guardians can manage profiles, plans, tasks and rewards and review submissions.</p>
-<p>Under <strong>Settings → Family members</strong>, active guardians can see pending
-invitation addresses and codes, share or revoke invitations and remove other guardians
-except the owner. A code works only with the invited email address. We count join attempts
+<p>On Free, only the owner can manage invitations and remove other guardians. On Pro,
+any active guardian can do so. The owner can’t be removed. Those with permission can see
+pending invitation addresses and available codes in <strong>Settings → Family members</strong>
+and share or revoke invitations. A code works only with the invited email address. We count join attempts
 to limit repeated guesses.</p>
 <ul>
   <li>An invited adult confirms permission from a parent or legal guardian to help each
@@ -114,19 +127,49 @@ or device location.</p>
 
 <section aria-labelledby="options">
 <h2 id="options">Optional features</h2>
+<h3 id="reports">Daily progress and mood reports</h3>
+<p>Free keeps the most recent <strong>30 days including today</strong> in your family’s time zone.
+Pro keeps up to <strong>24 months</strong>. These limits cover daily progress and optional
+mood history, including for paused or archived profiles. Pro shows monthly, quarterly and
+yearly trends, milestones, a badge timeline and counts of shared feelings without scoring them.</p>
+<p>Active guardians can <a href="support.html#export">export reports for active children from Progress → Reports</a>.
+The text file includes task totals and milestones. Shared feelings are excluded unless the
+guardian turns on <strong>Include shared feelings</strong>.
+When Pro ends, we give notice and allow 30 days to export older history before deleting
+what falls outside Free’s 30 days. Families already on Free have the same 30-day period
+when these limits take effect. Only during this period can active guardians also export reports
+for paused and archived children. The rolling 24-month maximum and the original
+<a href="#mood">eight-week limit for earlier mood answers</a> still apply during export.</p>
+<p>Keep exported files private. Removing data from Alba
+doesn’t remove copies saved or shared elsewhere.</p>
+<p>We delete expired report history. You cannot recover it by subscribing again.
+Records needed to run tasks, settle approvals and manage rewards and balances stay separate.
+Children keep earned badges, coins, companions, decorations, islands and land.
+Task photos have a separate <a href="#photos">14-day limit</a>.</p>
+
 <h3 id="mood">Mood check-ins</h3>
-<p>Mood check-ins are off by default for each child. With permission, a guardian can select the child in
-<strong>Progress → Mood check-ins → Set up</strong> and choose <strong>Allow mood check-ins</strong>.
-We record the profile, guardian, time and notice version.</p>
+<p>Mood check-ins are off by default for each child. A guardian with permission can read the notice
+and choose <strong>Allow mood check-ins</strong> during family setup or later in <strong>Today</strong>,
+<strong>Progress</strong> or <strong>Settings → Mood check-ins</strong>. We record the child’s profile,
+the guardian who agreed, the time and the notice version.</p>
+<p>Choosing <strong>Skip for now</strong> leaves check-ins off. If you dismiss the setup reminder
+on Today, Alba remembers that choice on this device for you and that child.</p>
 <p>In <strong>My day</strong>, a child can share one of nine feelings, skip, or change or
 remove today’s answer. The family time zone sets the day. The child sees today’s answer.
-Every active family guardian can see shared feelings in Progress. Alba asks for no written
-explanation and the choice has no effect on tasks, scores, coins or rewards.</p>
-<p>Daily cleanup removes answers after eight weeks. A skip or removal leaves a blank in
-Progress and a dated marker without a feeling so other devices won’t ask again that day.
+Every active family guardian can see today’s shared feeling on <strong>Today</strong> and the
+history in <strong>Progress</strong>. Alba asks for no written explanation and the choice
+has no effect on tasks, scores, coins or rewards.</p>
+<p>The <a href="#reports">report limits</a> apply to check-ins. If earlier permission covered
+eight weeks, we require renewed permission to keep new answers for longer. Answers shared
+under that earlier permission still expire within eight weeks, even if you renew permission
+or change plans.</p>
+<p>If a child skips or removes an answer,
+guardians see the same grey smile on Today and blank in Progress as when there is no answer.
+We keep a dated marker without a feeling so other devices won’t ask again that day.
 The next daily cleanup after the family day ends removes the marker.</p>
 <p>To erase that child’s consent record, feelings and skip markers for the whole family,
-choose <strong>Progress → Mood this week → Manage → Turn off and erase check-ins</strong>.
+select the child in <strong>Settings → Mood check-ins</strong> or open
+<strong>Progress → Mood this week → Manage</strong>, then choose <strong>Turn off and erase check-ins</strong>.
 Turning check-ins back on starts an empty history. <a href="#choices">Contact us</a>
 for help with an archived profile.</p>
 
@@ -145,8 +188,9 @@ out of your message.</p>
 
 <h3 id="calendar">Calendar access</h3>
 <p>Planner uses the events your family enters in Alba. Signing in with Google gives Alba
-no access to your calendars. Where sync is available, active guardians on Pro can give
-separate permission to connect a dedicated Google calendar for each child. Google sees
+no access to your calendars. Where sync is available, active guardians on Pro can open
+<strong>Settings → Guides → Google Calendar</strong> after setup and give separate permission
+to connect a dedicated Google calendar for each child. Google sees
 the child’s nickname and event titles, dates, times, locations and cancellations. Edits
 and cancellations sync both ways across participating children’s calendars. Anyone with
 access to those calendars may see event details. We store an encrypted connection token
@@ -213,7 +257,7 @@ information when required by law.</p>
 <h2 id="retention">Keeping and deleting information</h2>
 <p>We keep your private account record for the life of your account. You can remove your
 first name sooner. Shared records generally stay until the family or its owner’s account
-is deleted. The shorter periods for <a href="#mood">feelings</a>, <a href="#photos">photos</a>
+is deleted. The shorter periods for <a href="#reports">reports</a>, <a href="#mood">feelings</a>, <a href="#photos">photos</a>
 and <a href="#feedback">inbox feedback</a> still apply.</p>
 <nav aria-label="Deletion options">
   <a href="#child-removal">Child profile</a>
@@ -223,7 +267,7 @@ and <a href="#feedback">inbox feedback</a> still apply.</p>
 
 <h3 id="child-removal">Archive or delete a child’s profile</h3>
 <p>In <strong>Settings → Children</strong>, <strong>Archive child</strong> hides a profile from
-Kid Mode and planning for everyone. Tasks, progress, coins and companions stay saved. Alba
+Kid Mode and planning for everyone. Tasks, coins and companions stay saved. Reports expire on schedule. Alba
 keeps the archive dates and removes the child’s notification registrations. Choose
 <strong>Restore child</strong> to bring the profile back.</p>
 <p>For permanent removal, archive the child and settle outstanding task approvals and
@@ -247,8 +291,9 @@ your account, feedback and other families.</p>
 </ul>
 
 <h3 id="delete-account">Delete your guardian account</h3>
-<p>Choose <strong>Settings → My account → Delete account</strong> after setup, or
-<strong>Delete account</strong> during setup or when you have no family. This permanently removes
+<p>After setup, choose <strong>Settings → My account → Delete account</strong>. During guardian
+setup, choose <strong>Account options → Delete account</strong>. If you have no family, choose
+<strong>Delete account</strong> on the welcome screen. Deleting your account permanently removes
 your login, private name, declarations, agreement records, inbox feedback and
 <strong>every family you own</strong>. Other guardians lose access to those families.
 You leave families you joined. Their owners keep shared records, which may include
@@ -268,6 +313,14 @@ To request access, correction, a copy, deletion or withdrawal of permission, ema
 your identity and authority. See the <a href="support.html#access">family guide</a> for
 help with your account.</p>
 <p class="return"><a href="#top">Back to privacy topics</a></p>
+</section>
+
+<section aria-labelledby="build-51">
+<h2 id="build-51">Using TestFlight <span id="build-50">build 50</span> or 51?</h2>
+<p>To read the 25 December 2026 Privacy Policy and Terms of Use that came with your build,
+open them during guardian setup or in <strong>Settings → My account</strong>. The family plans
+and report retention update above applies to the upcoming release.
+See <a href="support.html#build-51">help for these builds</a>.</p>
 </section>
 
 <section class="archive" aria-labelledby="archive">
